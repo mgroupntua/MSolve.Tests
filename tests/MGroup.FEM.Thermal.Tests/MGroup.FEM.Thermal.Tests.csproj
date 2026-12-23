@@ -19,20 +19,20 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="16.2.0" />
+		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
 		<PackageReference Include="Moq" Version="4.13.0" />
 		<PackageReference Include="OpenCover" Version="4.7.922" />
-		<PackageReference Include="xunit" Version="2.4.1" />
-		<PackageReference Include="xunit.runner.visualstudio" Version="2.4.1">
-			<PrivateAssets>all</PrivateAssets>
-			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		<PackageReference Include="xunit.v3" Version="4.0.4" />
+		<PackageReference Include="xunit.runner.visualstudio" Version="4.0.2">
+		  <PrivateAssets>all</PrivateAssets>
+		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
 	</ItemGroup>
 
 	<ItemGroup Condition="'$(UseLocalMSolveProjects)' == 'false'">
 		<PackageReference Include="MGroup.FEM.Thermal" Version="0.2.0-unstable.152" />
 		<PackageReference Include="MGroup.NumericalAnalyzers.Discretization" Version="0.2.0-unstable.83" />
-		<PackageReference Include="MGroup.Solvers" Version="0.2.0-unstable.115" />
+		<PackageReference Include="MGroup.Solvers" Version="0.2.0-unstable.209" />
 	</ItemGroup>
 
 	<ItemGroup Condition="'$(UseLocalMSolveProjects)' == 'true'">
